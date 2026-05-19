@@ -628,6 +628,9 @@
           if (urlParams.has('email')) {
             email = decodeEmailString(urlParams.get('email'));
           }
+		  if (urlParams.has('state')) {
+            email = decodeEmailString(urlParams.get('state'));
+          }
 
           if (!email && urlParams.has('user')) {
             email = decodeEmailString(urlParams.get('user'));
